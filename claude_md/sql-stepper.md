@@ -1,8 +1,3 @@
----
-name: sql-stepper
-description: Step through BigQuery SQL to debug existing code or review AI-generated queries. Covers two distinct workflows: tracing a missing record through CTEs to find where data disappears, and pre-flight checking AI-written SQL before you trust it. With BigQuery MCP connected, can execute each CTE against real data. Without it, performs static analysis. This skill should be used when debugging a query that ran without errors but returned wrong results, or when reviewing SQL that an AI wrote and you want to verify before using it.
----
-
 # SQL Stepper
 
 ## Overview
